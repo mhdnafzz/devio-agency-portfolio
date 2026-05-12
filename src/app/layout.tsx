@@ -15,8 +15,8 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "Devio Agency | Digital Architecture for Visionaries",
-  description: "A world-class agency portfolio for Devio.",
+  title: "AOLA | Premium Digital Showcase",
+  description: "A world-class agency portfolio for AOLA.",
 };
 
 export default function RootLayout({

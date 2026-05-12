@@ -9,11 +9,11 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "#000000",
-        foreground: "#f8f9fa",
+        background: "#0D0D0D",
+        foreground: "#F5F5F5",
         accent: {
-          DEFAULT: "#9D4EDD", // Electric Purple
-          hover: "#B070E6",
+          DEFAULT: "#005F6B", // Deep Muted Teal
+          hover: "#007A8A",
         },
         charcoal: {
           50: "#f6f6f6",

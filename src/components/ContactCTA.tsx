@@ -57,7 +57,7 @@ export default function ContactCTA() {
         >
           <motion.button
             style={{ x: mouseXSpring, y: mouseYSpring }}
-            className="relative group bg-accent text-white font-montserrat font-bold text-2xl md:text-4xl py-6 px-12 rounded-full overflow-hidden transition-shadow duration-300 hover:shadow-[0_0_40px_rgba(157,78,221,0.6)]"
+            className="relative group bg-accent text-white font-montserrat font-bold text-2xl md:text-4xl py-6 px-12 rounded-full overflow-hidden transition-shadow duration-300 hover:shadow-[0_0_40px_rgba(0,95,107,0.6)]"
           >
             <span className="relative z-10">Start a Project</span>
             {/* Hover ripple effect */}

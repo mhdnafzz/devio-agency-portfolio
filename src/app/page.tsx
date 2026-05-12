@@ -15,7 +15,7 @@ export default function Home() {
       
       {/* Minimal Footer */}
       <footer className="py-8 border-t border-charcoal-900 text-center text-charcoal-500 text-sm">
-        <p>© {new Date().getFullYear()} Devio Agency. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} AOLA. All rights reserved.</p>
       </footer>
     </main>
   );

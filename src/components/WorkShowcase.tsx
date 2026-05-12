@@ -105,7 +105,7 @@ const TiltCard = ({ project }: { project: Project }) => {
       <div
         className="absolute inset-0 z-0 transition-opacity duration-300 opacity-0 group-hover:opacity-100 mix-blend-screen"
         style={{
-          background: "radial-gradient(circle at 50% 50%, rgba(157, 78, 221, 0.25), transparent 60%)",
+          background: "radial-gradient(circle at 50% 50%, rgba(0, 95, 107, 0.25), transparent 60%)",
         }}
       />
       

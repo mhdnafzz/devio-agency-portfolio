@@ -4,14 +4,14 @@
 
 @layer base {
   :root {
-    --background: 0 0% 0%; /* #000000 */
-    --foreground: 210 40% 98%; /* #f8f9fa */
-    --accent: 273 67% 58%; /* #9D4EDD - Electric Purple */
+    --background: 0 0% 5%; /* #0D0D0D */
+    --foreground: 0 0% 96%; /* #F5F5F5 */
+    --accent: 186 100% 21%; /* #005F6B */
   }
 
   body {
     @apply bg-background text-foreground overflow-x-hidden cursor-none; /* Hide default cursor */
-    background-color: #000000;
+    background-color: #0D0D0D;
   }
 }
 
@@ -19,12 +19,12 @@
   .mesh-gradient {
     background: radial-gradient(
         circle at 15% 50%,
-        rgba(157, 78, 221, 0.15),
+        rgba(0, 95, 107, 0.15),
         transparent 25%
       ),
       radial-gradient(
         circle at 85% 30%,
-        rgba(157, 78, 221, 0.1),
+        rgba(0, 95, 107, 0.1),
         transparent 25%
       );
     background-size: 200% 200%;
@@ -32,7 +32,7 @@
   }
 
   .text-glow {
-    text-shadow: 0 0 20px rgba(157, 78, 221, 0.3);
+    text-shadow: 0 0 20px rgba(0, 95, 107, 0.3);
   }
 
   .glass-panel {
