@@ -55,14 +55,16 @@ export default function ContactCTA() {
           onMouseLeave={handleMouseLeave}
           className="inline-block p-8 cursor-pointer"
         >
-          <motion.button
-            style={{ x: mouseXSpring, y: mouseYSpring }}
-            className="relative group bg-accent text-white font-montserrat font-bold text-2xl md:text-4xl py-6 px-12 rounded-full overflow-hidden transition-shadow duration-300 hover:shadow-[0_0_40px_rgba(0,95,107,0.6)]"
-          >
-            <span className="relative z-10">Start a Project</span>
-            {/* Hover ripple effect */}
-            <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out rounded-full" />
-          </motion.button>
+          <a href="https://instagram.com/mhdnafzz" target="_blank" rel="noopener noreferrer">
+            <motion.button
+              style={{ x: mouseXSpring, y: mouseYSpring }}
+              className="relative group bg-accent text-white font-montserrat font-bold text-2xl md:text-4xl py-6 px-12 rounded-full overflow-hidden transition-shadow duration-300 hover:shadow-[0_0_40px_rgba(0,95,107,0.6)]"
+            >
+              <span className="relative z-10">Start a Project</span>
+              {/* Hover ripple effect */}
+              <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out rounded-full" />
+            </motion.button>
+          </a>
         </div>
       </motion.div>
     </section>
